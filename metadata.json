@@ -1,0 +1,6 @@
+{
+  "name": "با من میای بیرون؟ — صفحه سورپرایز و راهنمای انتشار",
+  "description": "صفحه تعاملی «با من میای بیرون؟» با دکمه فراری و انیمیشن جشن، همراه با دانلود مستقیم index.html و راهنمای گام‌به‌گام انتشار در GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
